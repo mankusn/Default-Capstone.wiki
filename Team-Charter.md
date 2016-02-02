@@ -8,7 +8,7 @@ We seek to create an application that can accurately predict the departure and a
 
 Nick Mankus - Team Leader
 
-Tyler Windham
+Tyler Windham - Scrum Master
 
 Nick Lonsway
 
@@ -117,7 +117,7 @@ Ivan Sauerzopf
 
 - Nick Mankus: Github
 
-- Tyler Windham: Scrum Master
+- Tyler Windham: Scrums
 
 - Chris Martin: Burn-down Chart, Pivotal
 
