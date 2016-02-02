@@ -34,7 +34,7 @@ Ivan Sauerzopf
 
 - Medium: Slack, Mobile and Desktop versions 
 
-- Meeting time will be posted to a group messaging or shared calendar 
+- Meeting time will be posted to Google Calendar 
 
 - Clearly state responsibilities
 
@@ -75,7 +75,7 @@ Ivan Sauerzopf
 
 - Each member will be given an equal share of work; if a member is overworked/underworked, tell group immediately **before** assigned
 
-- Communicate any problems or issues with responsibilities as soon as they appear to cause a problem
+- Communicate any problems or issues with responsibilities as soon as they become apparent
 
 - Update user stories **as you complete them**
 
@@ -112,6 +112,8 @@ Ivan Sauerzopf
 - Camel naming convention
 
 - Describe each function with comment above code
+
+- Follow common standards and practices
 
 ##Section 5: Managers
 
