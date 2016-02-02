@@ -16,6 +16,10 @@ Chris Martin
 
 Ivan Sauerzopf
 
+###Contact Info
+
+- Nick Mankus: mankusnick@gmail.com
+
 ##Section 3: Rules
 
 ###1. Communication
@@ -24,13 +28,13 @@ Ivan Sauerzopf
 
 - Clearly state difficulties/misunderstandings ASAP
 
-- Medium: GroupMe messaging app, Google Calendar 
+- Medium: Slack, Mobile and Desktop versions 
 
 - Meeting time will be posted to a group messaging or shared calendar 
 
 - Clearly state responsibilities
 
-- Be direct and constructiver but respectful
+- Be direct and constructive but respectful
 
 - Clearly state conflicts with responsibilities
 
@@ -73,7 +77,7 @@ Ivan Sauerzopf
 
 - Everyone is expected to talk and contribute at all times
 
-##Section 4: Technology Standard
+##Section 4: Technology Standards
 
 ###Repository
 
@@ -85,13 +89,13 @@ Ivan Sauerzopf
 
 ###Coding Language:
 
-- TBD
+- Java, OOP
 
 ###Communications:
 
 - Messaging: Slack
 
-- Burn-down Chart: Pivitol 
+- Burn-down Chart: Pivotal 
 
 ###IDE
 
@@ -104,6 +108,18 @@ Ivan Sauerzopf
 - Camel naming convention
 
 - Describe each function with comment above code
+
+##Section 5: Managers
+
+- Nick Mankus: Github
+
+- Tyler Windham: Scrum Master
+
+- Chris Martin: Burn-down Chart, Pivotal
+
+- Ivan Sauersopf: Calendar and Deadlines
+
+- Nick Lonsway: Slack, Messaging
 
 
 
