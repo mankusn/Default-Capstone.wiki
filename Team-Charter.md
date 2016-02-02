@@ -20,6 +20,9 @@ Ivan Sauerzopf
 
 - Nick Mankus: mankusnick@gmail.com
 - Ivan Sauerzopf: pwr-181.lift@tamu.edu
+- Chris Martin: martinchris6611@gmail.com
+- Tyler Windham: tylerwindham47@gmail.com
+- Nick Lonsway: nlonz@tamu.edu
 
 ##Section 3: Rules
 
