@@ -19,6 +19,7 @@ Ivan Sauerzopf
 ###Contact Info
 
 - Nick Mankus: mankusnick@gmail.com
+- Ivan Sauerzopf: pwr-181.lift@tamu.edu
 
 ##Section 3: Rules
 
